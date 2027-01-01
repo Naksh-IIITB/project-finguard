@@ -4,6 +4,11 @@ FinGuard is a learning-focused fintech project that simulates a smart expense tr
 The backend owns the business rules and database, while a separate AI service scores
 transactions for unusual or suspicious behavior.
 
+![FinGuard flagging an unusual $1,850 payment made at 3 AM](docs/dashboard.png)
+
+*Demo data. Nine invented transactions: eight everyday ones, then a large late-night payment that the
+Isolation Forest model flags for review. An automated test runs this on every code change.*
+
 ## Quick Start
 
 Run the full stack with Docker:
